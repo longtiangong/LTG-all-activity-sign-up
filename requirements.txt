@@ -1,2 +1,6 @@
 qrcode[pil]
 reportlab
+requests
+pandas
+plotly
+streamlit
